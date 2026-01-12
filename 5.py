@@ -1,3 +1,4 @@
+print("Hajrá Fradi")
 #1
 import random
 kocka1 = random.randint(1,6)
